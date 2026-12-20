@@ -1,20 +1,10 @@
 # 🦅 DataRaven | 数鸦
 
-> **学术级开源数据检索引擎**
->
-> **Academic-grade Open Science Data Search Engine**
+**搜索科研数据集。** 在 Zenodo、Figshare 和数据期刊中查找可复用的原始数据。先用研究对象、地点和时间段缩小范围，再到来源页面核对版本、许可和引用方式。
 
-[![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-[![Status](https://img.shields.io/badge/Live_Demo-Online-success)](https://[你的GitHub用户名].github.io/[你的仓库名]/)
-[![Tech](https://img.shields.io/badge/Built_with-Vanilla_JS_%2B_Tailwind-38bdf8)]()
+**Find research datasets across repositories and data journals.** Try a query such as `urban heat island satellite temperature`. Open the source record to check the coverage, dataset version and reuse terms before citing it.
 
----
-
-## 🔗 在线访问 (Live Demo)
-
-👉 **[点击这里开始搜索 / Click here to start searching](https://rimagination.github.io/dataraven/)**
-
----
+[打开数鸦 / Search DataRaven](https://dataset.scansci.com/)
 
 ## 📖 项目简介 (Introduction)
 
@@ -65,4 +55,4 @@ DataRaven is a lightweight, privacy-first search engine designed specifically fo
 
 ## 📄 许可证 (License)
 
-本项目采用 [MIT License](LICENSE) 开源许可证。
+本项目采用 MIT License 开源许可证。
