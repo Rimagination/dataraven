@@ -2,11 +2,15 @@
   <img src="https://raw.githubusercontent.com/Rimagination/scansci-portal/main/assets/brand/dataraven-crow-only.webp" alt="DataRaven" width="284">
 </p>
 
+<div align="center">
+
 # 🦅 DataRaven | 数鸦
 
 **简体中文** · [English](./README.en.md)
 
 **[打开数鸦](https://dataset.scansci.com/)**，从 Zenodo、Figshare 等仓储和数据期刊中检索科研数据集，按年份筛选，查看来源并导出引用。
+
+</div>
 
 ## 快速开始
 
