@@ -1,58 +1,39 @@
 # 🦅 DataRaven | 数鸦
 
-**搜索科研数据集。** 在 Zenodo、Figshare 和数据期刊中查找可复用的原始数据。先用研究对象、地点和时间段缩小范围，再到来源页面核对版本、许可和引用方式。
+**简体中文** · [English](./README.en.md)
 
-**Find research datasets across repositories and data journals.** Try a query such as `urban heat island satellite temperature`. Open the source record to check the coverage, dataset version and reuse terms before citing it.
+**[打开数鸦](https://dataset.scansci.com/)**，从 Zenodo、Figshare 等仓储和数据期刊中检索科研数据集，按年份筛选，查看来源并导出引用。
 
-[打开数鸦 / Search DataRaven](https://dataset.scansci.com/)
+## 快速开始
 
-## 📖 项目简介 (Introduction)
+试着查找研究城市热岛的卫星温度数据。复制以下检索词，先只勾选“公开数据文件”。
 
-**DataRaven (数鸦)** 是一个专为科研人员设计的轻量级、无隐私追踪的科学数据搜索引擎。
+```text
+urban heat island satellite temperature
+```
 
-针对目前学术搜索中“普通文献淹没原始数据”的痛点，DataRaven 采用**严格白名单机制**与**多源聚合算法**，优先展示 *Scientific Data*, *ESSD*, *Figshare*, *Zenodo* 等顶级数据资源，剔除噪声，复刻 Google Scholar 的极简交互体验。
+打开一个候选记录，在来源页面检查研究区域、观测时间和空间分辨率。若结果太宽泛，可加上城市名或限定年份。
 
-DataRaven is a lightweight, privacy-first search engine designed specifically for scientific data discovery. It filters out noise by prioritizing top-tier data journals and repositories, offering a clean, Scholar-like experience.
+## 按任务选来源
 
----
+| 目标 | 选择的类型 | 下一步 |
+| --- | --- | --- |
+| 找可复用的数据文件 | 公开数据文件 | 在 Zenodo、Figshare、Dryad、PANGAEA 或 ScienceDB 等仓储核对版本与许可 |
+| 了解采集过程与质量控制 | 数据期刊 | 重点看 *Scientific Data*、*Earth System Science Data*、*Big Data Research* 等期刊中的数据说明 |
+| 了解其他人如何使用数据 | 综合学术期刊 | 按相关性或引用数排序，回到论文中查看方法 |
 
-## ✨ 核心特性 (Key Features)
+查找中文资源时还可使用 Findata 和国家数据局的快捷入口。
 
-### 🎯 纯净模式 (Purity Protocol)
-- **智能过滤**: 勾选“数据期刊”时启用严格算法，只保留 *Scientific Data*, *ESSD*, *Big Data Research* 等 12+ 本顶级数据期刊内容。
-- **去噪**: 自动过滤发在普通期刊上的非数据类文章。
+## 引用与限制
 
-### ⚡️ 多源聚合 (Hybrid Search)
-- **OpenAlex API**: 覆盖全球 2.5 亿篇学术文献元数据。
-- **DataCite API**: 直连 Figshare, Zenodo, Dryad, PANGAEA, ScienceDB 等主流数据仓储。
+可复制 GB/T 7714、APA 引用或 BibTeX 条目。引用前核对作者、年份和 DOI，尤其要区分数据集本身与介绍它的论文。是否可以下载、再利用和再发布，以原始数据记录中的条款为准。
 
-### 🎓 学术级交互 (Scholar UI)
-- **完美复刻**: 包含按年份筛选、按引用数排序、按相关性排序。
-- **引用工具**: 一键生成 **GB/T 7714**, **APA**, **MLA** 格式引用，支持 BibTeX 导出。
-- **中文优化**: 内置 FinData、ScienceDB、国家数据局的直通车跳转。
+## 实现与部署
 
----
+[`index.html`](index.html) 使用 HTML5、原生 JavaScript 和通过 CDN 加载的 Tailwind CSS，在 GitHub Pages 上作为静态站点发布。浏览器直接向第三方数据服务发送查询。DataCite 提供仓储记录，OpenAlex 检索论文，数据期刊筛选使用来源名单，Crossref 用于近期数据文章。
 
-## 🛠 技术栈 (Tech Stack)
+## 作者与许可
 
-本项目采用 **无后端 (Serverless)** 纯前端架构：
+Liang Ren · 清华大学 · [rl23@mails.tsinghua.edu.cn](mailto:rl23@mails.tsinghua.edu.cn)
 
-* **Core**: HTML5, Vanilla JavaScript (ES6+)
-* **Styling**: Tailwind CSS (CDN)
-* **APIs**: OpenAlex, DataCite, CrossRef
-* **Deployment**: GitHub Pages
-
----
-
-## 👨‍💻 开发者 (Developer)
-
-**Liang Ren**
-
-* 🎓 Tsinghua University
-* 📧 Email: [rl23@mails.tsinghua.edu.cn](mailto:rl23@mails.tsinghua.edu.cn)
-
----
-
-## 📄 许可证 (License)
-
-本项目采用 MIT License 开源许可证。
+项目代码采用 MIT 许可。数据集各有自己的使用条件。
