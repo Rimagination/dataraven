@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Rimagination/scansci-portal/main/assets/brand/dataraven-crow-only.webp" alt="DataRaven" width="284">
+</p>
+
 # 🦅 DataRaven | 数鸦
 
 [简体中文](./README.md) · **English**
